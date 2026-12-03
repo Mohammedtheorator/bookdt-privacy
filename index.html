@@ -205,7 +205,7 @@
     <main class="main">
 
         <h1 class="page-title">Privacy Policy</h1>
-        <p class="effective-date">Effective date: December 1, 2026</p>
+        <p class="effective-date">Effective date: December 3, 2026</p>
 
         <div class="section">
             <div class="section-header">
@@ -214,7 +214,7 @@
             </div>
             <div class="section-body">
                 <p>Bookdt helps friends find time they're all free and make plans together. This policy covers the Bookdt app for iPhone, Android, and the web. It explains what we collect, why, who can see it, and how to delete it.</p>
-                <p>The older Bookdt web app at app.bookdt.app works differently while it is being retired. Section 11 covers it.</p>
+                <p>The older Bookdt web app at app.bookdt.app works differently while it is being retired. Section 12 covers it.</p>
             </div>
         </div>
 
@@ -234,6 +234,7 @@
                     <li><strong>Messages and groups.</strong> Messages you send in 1:1 chats and groups, plan cards posted in a chat, group names, who is in each group, and which messages you have read.</li>
                     <li><strong>Reports.</strong> When you report someone: the reason, your note, and a copy of what you reported (the message text, or the photo they had at the time).</li>
                     <li><strong>In-app notices,</strong> such as a new friend request, an invite, or a change to a plan.</li>
+                    <li><strong>Push notifications, if you turn them on.</strong> Your device's push token (an address Apple or Google gives the app so notifications can reach that device) and whether the device is an iPhone or an Android phone, stored linked to your account and to your sign-in on that device. Your notification settings: which kinds of push you've turned off, and which chats you've muted. A short record of each push (who it was for, what kind it was, and whether it was sent), deleted 2 days later. Section 5 has the details.</li>
                     <li><strong>Service logs.</strong> Our backend provider keeps short-lived technical logs of requests (such as IP address, time, and device or browser details) to run and secure the service.</li>
                 </ul>
                 <p>We don't use advertising, analytics, or tracking tools, and we don't access your contacts or your device's location.</p>
@@ -246,7 +247,7 @@
                 <h2 class="section-title">How We Use It</h2>
             </div>
             <div class="section-body">
-                <p>Only to run Bookdt: to sign you in, show your profile to the right people, find times you and your friends are all free, create and update plans, deliver messages, keep people safe (blocking, reports, and acting on reports), and keep the service secure. We don't sell or rent your personal data, and we don't use it for advertising or to train AI models.</p>
+                <p>Only to run Bookdt: to sign you in, show your profile to the right people, find times you and your friends are all free, create and update plans, deliver messages, send the push notifications you turn on, keep people safe (blocking, reports, and acting on reports), and keep the service secure. We don't sell or rent your personal data, and we don't use it for advertising or to train AI models.</p>
             </div>
         </div>
 
@@ -272,6 +273,25 @@
         <div class="section">
             <div class="section-header">
                 <span class="section-number">5</span>
+                <h2 class="section-title">Push Notifications</h2>
+            </div>
+            <div class="section-body">
+                <p>Push notifications are optional, and everything in Bookdt works without them. The app asks only after you first make a plan, send a message, or send a friend request, never when you first open it. They tell you about invites, answers, and cancelled plans; new messages in your chats and groups; and friend requests and new friends. We never send advertising or marketing pushes.</p>
+                <ul>
+                    <li><strong>What a push contains:</strong> the handle of the person it's about, a plan's name and time (shown in your time zone), a group's name, or how many new messages are waiting. It also carries the ids the app needs to open the right screen when you tap it, and the number shown on the app's icon.</li>
+                    <li><strong>What a push never contains:</strong> the text of a message, photos, email addresses, or anyone's name (only handles), and nothing about blocks, reports, suspensions, or someone being removed from a group.</li>
+                    <li><strong>How it's delivered:</strong> we send each push through the Expo push service, run by 650 Industries, Inc., which passes it to Apple Push Notification service for iPhone, and to Google Firebase Cloud Messaging for Android once push notifications are available there. Expo, Apple, and Google receive the push and your device's push token only to deliver it.</li>
+                    <li><strong>When your push token is deleted:</strong> when you sign out on that device, when you delete your account, and when Apple or Google tell us the app can no longer receive pushes on that device (for example, after it's uninstalled).</li>
+                    <li><strong>Turning pushes off in the app:</strong> Profile → Notifications has a switch for each kind: Plans, Messages, Group chats, and Friend requests. Your choices are kept with your account, so they apply on every device you sign in on. To quiet one chat, open its menu, or Group info for a group, and choose Mute.</li>
+                    <li><strong>Turning pushes off on iPhone:</strong> Settings → Notifications → Bookdt, then turn off Allow Notifications. You can turn them back on there at any time.</li>
+                </ul>
+                <p>Turning pushes off, or never turning them on, changes nothing else: invites, answers, and messages still appear in the app.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">6</span>
                 <h2 class="section-title">Google Calendar API Usage</h2>
             </div>
             <div class="section-body">
@@ -282,15 +302,16 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">6</span>
+                <span class="section-number">7</span>
                 <h2 class="section-title">Service Providers</h2>
             </div>
             <div class="section-body">
                 <p>We share data only with the providers that run Bookdt for us, and only what each needs:</p>
                 <ul>
                     <li><strong>Supabase</strong> hosts our database, sign-in, file storage for profile photos, and server functions. Your data is stored in the United States (Amazon Web Services, us-east-1).</li>
-                    <li><strong>Google</strong> provides Google sign-in and Google Calendar.</li>
-                    <li><strong>Apple</strong> provides Sign in with Apple.</li>
+                    <li><strong>Google</strong> provides Google sign-in and Google Calendar, and will deliver push notifications to Android phones (Firebase Cloud Messaging) once push notifications are available there.</li>
+                    <li><strong>Apple</strong> provides Sign in with Apple, and delivers push notifications to iPhones (Apple Push Notification service).</li>
+                    <li><strong>Expo</strong> (650 Industries, Inc.) delivers push notifications to Apple and Google: for each push it receives the push's content (section 5) and your device's push token.</li>
                     <li><strong>Resend</strong> sends each new report to our moderation inbox: both people's handles and user ids, the reason, the note, and the reported message text or a link to the reported photo.</li>
                     <li><strong>Cloudflare</strong> runs our domain's DNS and forwards email sent to support@bookdt.app to our inbox, which is hosted by Google (Gmail).</li>
                 </ul>
@@ -299,12 +320,12 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">7</span>
+                <span class="section-number">8</span>
                 <h2 class="section-title">How We Protect Your Data</h2>
             </div>
             <div class="section-body">
                 <ul>
-                    <li><strong>Encryption in transit:</strong> everything between your device, Bookdt, and Google or Apple travels over TLS (HTTPS).</li>
+                    <li><strong>Encryption in transit:</strong> everything between your device, Bookdt, Google, Apple, and Expo travels over TLS (HTTPS).</li>
                     <li><strong>Encryption at rest:</strong> our database and file storage are encrypted at rest by our hosting provider.</li>
                     <li><strong>Access rules in the database:</strong> every table has rules that let each person read only what they are allowed to see, and changes go through server functions that check who is asking.</li>
                     <li><strong>Tokens stay on the server:</strong> Google and Apple tokens are readable only by our server functions.</li>
@@ -315,7 +336,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">8</span>
+                <span class="section-number">9</span>
                 <h2 class="section-title">How Long We Keep It, and Deleting Your Account</h2>
             </div>
             <div class="section-body">
@@ -324,17 +345,17 @@
                     <li>cancels the Google Calendar events for plans you host and revokes Bookdt's access to your Google account and your Apple ID</li>
                     <li>cancels plans you host and tells the guests</li>
                     <li>deletes your 1:1 conversations for both people, and the messages you sent in groups; a group you own passes to the member who has been in it longest</li>
-                    <li>deletes your profile, photos, free hours, friends, blocks, plans, notices, and reports made by you or about you</li>
+                    <li>deletes your profile, photos, free hours, friends, blocks, plans, notices, push tokens, notification settings, and reports made by you or about you</li>
                 </ul>
                 <p>Deletion is permanent. If you sign up again with the same email, you start as a new person with no friends or history. Emails Google already sent about plan events, and events in other people's own calendars, are kept by Google under its own policies.</p>
-                <p>Other things you can do in the app at any time: change your handle, remove your photo, disconnect Google Calendar, delete a message you sent, block or unblock someone, and leave a group. A profile photo you replace or remove is deleted from storage within a few hours. If you report someone's photo, that photo is kept for up to one year for review, unless either account is deleted first.</p>
+                <p>Other things you can do in the app at any time: change your handle, remove your photo, disconnect Google Calendar, delete a message you sent, block or unblock someone, leave a group, and turn push notifications off or mute a chat. A profile photo you replace or remove is deleted from storage within a few hours. If you report someone's photo, that photo is kept for up to one year for review, unless either account is deleted first.</p>
                 <p>If your account is suspended, email <a href="mailto:support@bookdt.app">support@bookdt.app</a> to have it deleted. You can also email us to ask for a copy of your data or to correct it.</p>
             </div>
         </div>
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">9</span>
+                <span class="section-number">10</span>
                 <h2 class="section-title">Google API Services User Data Policy</h2>
             </div>
             <div class="section-body">
@@ -344,7 +365,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">10</span>
+                <span class="section-number">11</span>
                 <h2 class="section-title">Children</h2>
             </div>
             <div class="section-body">
@@ -354,7 +375,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">11</span>
+                <span class="section-number">12</span>
                 <h2 class="section-title">The Older Bookdt Web App</h2>
             </div>
             <div class="section-body">
@@ -364,7 +385,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">12</span>
+                <span class="section-number">13</span>
                 <h2 class="section-title">Changes to This Policy</h2>
             </div>
             <div class="section-body">
@@ -374,7 +395,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">13</span>
+                <span class="section-number">14</span>
                 <h2 class="section-title">Contact</h2>
             </div>
             <div class="section-body">
