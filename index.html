@@ -205,7 +205,7 @@
     <main class="main">
 
         <h1 class="page-title">Privacy Policy</h1>
-        <p class="effective-date">Effective date: December 3, 2026</p>
+        <p class="effective-date">Effective date: December 16, 2026</p>
 
         <div class="section">
             <div class="section-header">
@@ -213,8 +213,8 @@
                 <h2 class="section-title">About This Policy</h2>
             </div>
             <div class="section-body">
-                <p>Bookdt helps friends find time they're all free and make plans together. This policy covers the Bookdt app for iPhone, Android, and the web. It explains what we collect, why, who can see it, and how to delete it.</p>
-                <p>The older Bookdt web app at app.bookdt.app works differently while it is being retired. Section 12 covers it.</p>
+                <p>Bookdt helps friends find time they're all free and make plans together. This policy covers the Bookdt app for iPhone, Android, and the web, and the bookdt.app website. It explains what we collect, why, who can see it, and how to delete it.</p>
+                <p>The older Bookdt web app at app.bookdt.app works differently while it is being retired. Section 13 covers it.</p>
             </div>
         </div>
 
@@ -235,9 +235,10 @@
                     <li><strong>Reports.</strong> When you report someone: the reason, your note, and a copy of what you reported (the message text, or the photo they had at the time).</li>
                     <li><strong>In-app notices,</strong> such as a new friend request, an invite, or a change to a plan.</li>
                     <li><strong>Push notifications, if you turn them on.</strong> Your device's push token (an address Apple or Google gives the app so notifications can reach that device) and whether the device is an iPhone or an Android phone, stored linked to your account and to your sign-in on that device. Your notification settings: which kinds of push you've turned off, and which chats you've muted. A short record of each push (who it was for, what kind it was, and whether it was sent), deleted 2 days later. Section 5 has the details.</li>
+                    <li><strong>How the app and the website are used.</strong> Which screens and pages are opened, and when someone signs in, makes or answers a plan, or sends a message (never the text). Section 6 lists exactly what, and how to have it deleted.</li>
                     <li><strong>Service logs.</strong> Our backend provider keeps short-lived technical logs of requests (such as IP address, time, and device or browser details) to run and secure the service.</li>
                 </ul>
-                <p>We don't use advertising, analytics, or tracking tools, and we don't access your contacts or your device's location.</p>
+                <p>We don't use advertising or tracking tools, we don't use your device's advertising identifier, and we don't access your contacts or your device's location. The one analytics tool we use, PostHog, is described in section 6.</p>
             </div>
         </div>
 
@@ -247,7 +248,7 @@
                 <h2 class="section-title">How We Use It</h2>
             </div>
             <div class="section-body">
-                <p>Only to run Bookdt: to sign you in, show your profile to the right people, find times you and your friends are all free, create and update plans, deliver messages, send the push notifications you turn on, keep people safe (blocking, reports, and acting on reports), and keep the service secure. We don't sell or rent your personal data, and we don't use it for advertising or to train AI models.</p>
+                <p>Only to run Bookdt: to sign you in, show your profile to the right people, find times you and your friends are all free, create and update plans, deliver messages, send the push notifications you turn on, understand which parts of the app and the website people use so we can improve them, keep people safe (blocking, reports, and acting on reports), and keep the service secure. We don't sell or rent your personal data, and we don't use it for advertising or to train AI models.</p>
             </div>
         </div>
 
@@ -292,6 +293,25 @@
         <div class="section">
             <div class="section-header">
                 <span class="section-number">6</span>
+                <h2 class="section-title">Product Analytics</h2>
+            </div>
+            <div class="section-body">
+                <p>We use PostHog (PostHog, Inc., United States) to count how the Bookdt app and the bookdt.app website are used, so we can see what works and fix what doesn't. PostHog stores this data for us in the United States, and processes it only on our behalf.</p>
+                <ul>
+                    <li><strong>In the app (iPhone and Android):</strong> each screen you open, by its name (for example "Friends" or "a chat", never which chat); when the app is installed, opened, and closed; and when you sign in (with Google or Apple), finish setting up, close Google's calendar screen (and whether the calendar connected), make a plan (from where, and how many guests), answer or cancel a plan, send a message (whether it was a 1:1 chat or a group, never the text), start a group (how many people, never who), send or answer a friend request, share or use an invite link, and answer "Turn on notifications?".</li>
+                    <li><strong>On bookdt.app:</strong> the pages you view, the buttons and links you click, the site that sent you, and whether an invite link worked. A link's invite code is removed before anything is sent.</li>
+                    <li><strong>With each of these:</strong> the app's version, your device model and operating system, or your browser, and your IP address, from which PostHog estimates an approximate location (city and country).</li>
+                    <li><strong>Who it's tied to:</strong> a random id the app or the site creates (on the website it is kept in a first-party cookie and your browser's storage). Once you sign in to the app, it is also tied to your Bookdt user id, so we can count what one person does across visits. When you sign out, the app starts a new random id.</li>
+                    <li><strong>What it never includes:</strong> your handle, name, email address, photos, message text, plan names, who your friends are, invite codes, or sign-in tokens. We don't record your screen or your sessions.</li>
+                    <li><strong>What it's never used for:</strong> advertising, selling, or combining with data from other companies, or following you across other apps and websites.</li>
+                    <li><strong>Deleting it:</strong> when you delete your account, we ask PostHog to delete the usage data tied to your account, within an hour or so; PostHog finishes removing it within about 30 days. Website visits that were never tied to an account aren't linked to you, and PostHog keeps them under its own retention policy.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">7</span>
                 <h2 class="section-title">Google Calendar API Usage</h2>
             </div>
             <div class="section-body">
@@ -302,7 +322,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">7</span>
+                <span class="section-number">8</span>
                 <h2 class="section-title">Service Providers</h2>
             </div>
             <div class="section-body">
@@ -312,6 +332,7 @@
                     <li><strong>Google</strong> provides Google sign-in and Google Calendar, and will deliver push notifications to Android phones (Firebase Cloud Messaging) once push notifications are available there.</li>
                     <li><strong>Apple</strong> provides Sign in with Apple, and delivers push notifications to iPhones (Apple Push Notification service).</li>
                     <li><strong>Expo</strong> (650 Industries, Inc.) delivers push notifications to Apple and Google: for each push it receives the push's content (section 5) and your device's push token.</li>
+                    <li><strong>PostHog</strong> (PostHog, Inc.) stores the usage data described in section 6, in the United States.</li>
                     <li><strong>Resend</strong> sends each new report to our moderation inbox: both people's handles and user ids, the reason, the note, and the reported message text or a link to the reported photo.</li>
                     <li><strong>Cloudflare</strong> runs our domain's DNS and forwards email sent to support@bookdt.app to our inbox, which is hosted by Google (Gmail).</li>
                 </ul>
@@ -320,12 +341,12 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">8</span>
+                <span class="section-number">9</span>
                 <h2 class="section-title">How We Protect Your Data</h2>
             </div>
             <div class="section-body">
                 <ul>
-                    <li><strong>Encryption in transit:</strong> everything between your device, Bookdt, Google, Apple, and Expo travels over TLS (HTTPS).</li>
+                    <li><strong>Encryption in transit:</strong> everything between your device, Bookdt, Google, Apple, Expo, and PostHog travels over TLS (HTTPS).</li>
                     <li><strong>Encryption at rest:</strong> our database and file storage are encrypted at rest by our hosting provider.</li>
                     <li><strong>Access rules in the database:</strong> every table has rules that let each person read only what they are allowed to see, and changes go through server functions that check who is asking.</li>
                     <li><strong>Tokens stay on the server:</strong> Google and Apple tokens are readable only by our server functions.</li>
@@ -336,7 +357,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">9</span>
+                <span class="section-number">10</span>
                 <h2 class="section-title">How Long We Keep It, and Deleting Your Account</h2>
             </div>
             <div class="section-body">
@@ -346,6 +367,7 @@
                     <li>cancels plans you host and tells the guests</li>
                     <li>deletes your 1:1 conversations for both people, and the messages you sent in groups; a group you own passes to the member who has been in it longest</li>
                     <li>deletes your profile, photos, free hours, friends, blocks, plans, notices, push tokens, notification settings, and reports made by you or about you</li>
+                    <li>asks PostHog to delete the usage data tied to your account (section 6)</li>
                 </ul>
                 <p>Deletion is permanent. If you sign up again with the same email, you start as a new person with no friends or history. Emails Google already sent about plan events, and events in other people's own calendars, are kept by Google under its own policies.</p>
                 <p>Other things you can do in the app at any time: change your handle, remove your photo, disconnect Google Calendar, delete a message you sent, block or unblock someone, leave a group, and turn push notifications off or mute a chat. A profile photo you replace or remove is deleted from storage within a few hours. If you report someone's photo, that photo is kept for up to one year for review, unless either account is deleted first.</p>
@@ -355,7 +377,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">10</span>
+                <span class="section-number">11</span>
                 <h2 class="section-title">Google API Services User Data Policy</h2>
             </div>
             <div class="section-body">
@@ -365,7 +387,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">11</span>
+                <span class="section-number">12</span>
                 <h2 class="section-title">Children</h2>
             </div>
             <div class="section-body">
@@ -375,7 +397,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">12</span>
+                <span class="section-number">13</span>
                 <h2 class="section-title">The Older Bookdt Web App</h2>
             </div>
             <div class="section-body">
@@ -385,7 +407,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">13</span>
+                <span class="section-number">14</span>
                 <h2 class="section-title">Changes to This Policy</h2>
             </div>
             <div class="section-body">
@@ -395,7 +417,7 @@
 
         <div class="section">
             <div class="section-header">
-                <span class="section-number">14</span>
+                <span class="section-number">15</span>
                 <h2 class="section-title">Contact</h2>
             </div>
             <div class="section-body">
